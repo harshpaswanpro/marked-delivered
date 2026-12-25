@@ -4,7 +4,11 @@ The app says your milk was delivered. The doorstep is empty. This project tests 
 
 **[Open the society](https://harshpaswanpro.github.io/marked-delivered/)**
 
-![A housing society at dawn. Red lights show homes marked delivered with no milk.](assets/society.png)
+![Three apartment blocks with open corridors at dawn. A blue line shows how far the rider's phone was from the door.](assets/corridor.jpg)
+
+Twelve deliveries come in and you have four photos. Read the signs, ask or trust, then look at the mat.
+
+![A doorstep with two milk pouches and a bottle on the mat.](assets/doorstep.jpg)
 
 ## Why I made it
 
@@ -40,7 +44,7 @@ Average of 1,500 simulated rounds of 60 homes. The middle three checks ask for a
 - `src/rounds/model.py` walks each round. Riders skip more homes when they are late, new to the area, or facing an unclear address. Some skipped homes are still tapped "delivered" from the last door, from the gate, or after leaving milk at a neighbour's.
 - The score is a logistic regression trained on 1,500 past rounds. It learns from customer complaints, not from the truth, because complaints are all a company sees.
 - A failed photo sends the rider back during the round, or tells the customer straight away.
-- `web/` runs the same model in the browser. A test checks that it matches Python.
+- `web/` runs the same model in the browser, in a 3D housing society made in code with three.js (`society.js`). A test checks that it matches Python.
 
 ```
 pip install -e ".[dev]"

@@ -6,7 +6,7 @@ export function draw(c, seed) {
   for (let i = 0; i < c.homes; i++) out.push({ new: fresh, top: Math.floor(i / per) % c.floors === 0, weak: u() < c.weak_address, step: Math.max(45, c.step_s[0] + c.step_s[1] * n()), skip: u(), lie: u(), how: u(), batch: u(), far: u(), e: n(), f: n(), quick: u(), pick: u(), photo: u(), back: u(), complain: u() })
   return out
 }
-const score = (w, o) => w[0] + w[1] * o.dist / 20 + (o.gap < 20 ? w[2] : 0) + (o.weak ? w[3] : 0) + (o.top ? w[4] : 0) + (o.new ? w[5] : 0) + w[6] * Math.max(0, o.behind) / 10
+export const score = (w, o) => w[0] + w[1] * o.dist / 20 + (o.gap < 20 ? w[2] : 0) + (o.weak ? w[3] : 0) + (o.top ? w[4] : 0) + (o.new ? w[5] : 0) + w[6] * Math.max(0, o.behind) / 10
 export function play(c, homes, rule = 'none', coef, line) {
   let t = 0; const s = c.skip, how = c.false_how
   return homes.map((h, i) => {
