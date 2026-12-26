@@ -58,3 +58,5 @@ npm install && npm run build
 The homes, riders, timings and false taps are all made up (`config.yml`). I had no company data, so the numbers compare checks and do not forecast savings. The model leaves out rain, stock running out and customers who claim falsely. Most skipped homes are not a rider's fault, so a real version should let riders explain a failed photo. Test it on a few riders first.
 
 A practice project by Harsh Paswan. Not connected to any delivery company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
