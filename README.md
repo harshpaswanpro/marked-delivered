@@ -1,5 +1,7 @@
 # Marked delivered
 
+> **The app says the milk came. Did it?** One photo in ten, asked at the right doors, cuts false marks from 10.7 to 4.0 in 1,000.
+
 The app says your milk was delivered. The doorstep is empty. This project tests how a home-delivery company could catch that while the rider is still in the building, without slowing every round. It runs in a 3D housing society at dawn.
 
 **[Open the society](https://harshpaswanpro.github.io/marked-delivered/)**
